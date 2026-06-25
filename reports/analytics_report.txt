@@ -1,0 +1,22 @@
+=========================================================
+                  PLATFORM ANALYTICS REPORT              
+=========================================================
+Generated On: 2026-06-25
+
+Total Students Registered  : 503
+Total Courses Offered      : 10
+Total Certificates Issued  : 7
+Average Student Progress   : 49.17%
+
+Members Joined per Course:
+- Java Programming: 250 members
+- Object Oriented Programming: 167 members
+- Web Development: 125 members
+- Data Structures: 100 members
+- Database Systems: 83 members
+- Algorithms: 0 members
+- Artificial Intelligence: 0 members
+- Cloud Computing: 0 members
+- Cybersecurity Essentials: 0 members
+- Machine Learning: 0 members
+=========================================================

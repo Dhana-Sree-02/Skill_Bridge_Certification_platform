@@ -1,0 +1,16 @@
+=========================================================
+                   COURSE CATALOG REPORT                 
+=========================================================
+Course ID  | Course Name                    | Duration   | Level       
+---------------------------------------------------------
+1          | Java Programming               | 30         | Beginner    
+2          | Object Oriented Programming    | 25         | Beginner    
+3          | Data Structures                | 45         | Intermediate
+4          | Algorithms                     | 40         | Advanced    
+5          | Artificial Intelligence        | 50         | Advanced    
+6          | Web Development                | 35         | Beginner    
+7          | Database Systems               | 30         | Intermediate
+8          | Machine Learning               | 48         | Advanced    
+9          | Cloud Computing                | 28         | Intermediate
+10         | Cybersecurity Essentials       | 20         | Beginner    
+=========================================================

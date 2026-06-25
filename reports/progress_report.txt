@@ -1,0 +1,731 @@
+=========================================================
+                  STUDENT PROGRESS REPORT                
+=========================================================
+Student ID   | Course Name               | Progress   | Status    
+---------------------------------------------------------
+S1002        | Java Programming          | 34.0     % | ENROLLED  
+S1004        | Java Programming          | 68.0     % | ENROLLED  
+S1006        | Java Programming          | 1.0      % | ENROLLED  
+S1008        | Java Programming          | 35.0     % | ENROLLED  
+S1010        | Java Programming          | 69.0     % | ENROLLED  
+S1012        | Java Programming          | 2.0      % | ENROLLED  
+S1014        | Java Programming          | 36.0     % | ENROLLED  
+S1016        | Java Programming          | 70.0     % | ENROLLED  
+S1018        | Java Programming          | 3.0      % | ENROLLED  
+S1020        | Java Programming          | 37.0     % | ENROLLED  
+S1022        | Java Programming          | 71.0     % | ENROLLED  
+S1024        | Java Programming          | 4.0      % | ENROLLED  
+S1026        | Java Programming          | 38.0     % | ENROLLED  
+S1028        | Java Programming          | 72.0     % | ENROLLED  
+S1030        | Java Programming          | 5.0      % | ENROLLED  
+S1032        | Java Programming          | 39.0     % | ENROLLED  
+S1034        | Java Programming          | 73.0     % | ENROLLED  
+S1036        | Java Programming          | 6.0      % | ENROLLED  
+S1038        | Java Programming          | 40.0     % | ENROLLED  
+S1040        | Java Programming          | 74.0     % | ENROLLED  
+S1042        | Java Programming          | 7.0      % | ENROLLED  
+S1044        | Java Programming          | 41.0     % | ENROLLED  
+S1046        | Java Programming          | 75.0     % | ENROLLED  
+S1048        | Java Programming          | 8.0      % | ENROLLED  
+S1050        | Java Programming          | 42.0     % | ENROLLED  
+S1052        | Java Programming          | 76.0     % | ENROLLED  
+S1054        | Java Programming          | 9.0      % | ENROLLED  
+S1056        | Java Programming          | 43.0     % | ENROLLED  
+S1058        | Java Programming          | 77.0     % | ENROLLED  
+S1060        | Java Programming          | 10.0     % | ENROLLED  
+S1062        | Java Programming          | 44.0     % | ENROLLED  
+S1064        | Java Programming          | 78.0     % | ENROLLED  
+S1066        | Java Programming          | 11.0     % | ENROLLED  
+S1068        | Java Programming          | 45.0     % | ENROLLED  
+S1070        | Java Programming          | 79.0     % | ENROLLED  
+S1072        | Java Programming          | 12.0     % | ENROLLED  
+S1074        | Java Programming          | 46.0     % | ENROLLED  
+S1076        | Java Programming          | 80.0     % | ENROLLED  
+S1078        | Java Programming          | 13.0     % | ENROLLED  
+S1080        | Java Programming          | 47.0     % | ENROLLED  
+S1082        | Java Programming          | 81.0     % | ENROLLED  
+S1084        | Java Programming          | 14.0     % | ENROLLED  
+S1086        | Java Programming          | 48.0     % | ENROLLED  
+S1088        | Java Programming          | 82.0     % | ENROLLED  
+S1090        | Java Programming          | 15.0     % | ENROLLED  
+S1092        | Java Programming          | 49.0     % | ENROLLED  
+S1094        | Java Programming          | 83.0     % | ENROLLED  
+S1096        | Java Programming          | 16.0     % | ENROLLED  
+S1098        | Java Programming          | 50.0     % | ENROLLED  
+S1100        | Java Programming          | 84.0     % | ENROLLED  
+S1102        | Java Programming          | 17.0     % | ENROLLED  
+S1104        | Java Programming          | 51.0     % | ENROLLED  
+S1106        | Java Programming          | 85.0     % | ENROLLED  
+S1108        | Java Programming          | 18.0     % | ENROLLED  
+S1110        | Java Programming          | 52.0     % | ENROLLED  
+S1112        | Java Programming          | 86.0     % | ENROLLED  
+S1114        | Java Programming          | 19.0     % | ENROLLED  
+S1116        | Java Programming          | 53.0     % | ENROLLED  
+S1118        | Java Programming          | 87.0     % | ENROLLED  
+S1120        | Java Programming          | 20.0     % | ENROLLED  
+S1122        | Java Programming          | 54.0     % | ENROLLED  
+S1124        | Java Programming          | 88.0     % | ENROLLED  
+S1126        | Java Programming          | 21.0     % | ENROLLED  
+S1128        | Java Programming          | 55.0     % | ENROLLED  
+S1130        | Java Programming          | 89.0     % | ENROLLED  
+S1132        | Java Programming          | 22.0     % | ENROLLED  
+S1134        | Java Programming          | 56.0     % | ENROLLED  
+S1136        | Java Programming          | 90.0     % | ENROLLED  
+S1138        | Java Programming          | 23.0     % | ENROLLED  
+S1140        | Java Programming          | 57.0     % | ENROLLED  
+S1142        | Java Programming          | 91.0     % | ENROLLED  
+S1144        | Java Programming          | 24.0     % | ENROLLED  
+S1146        | Java Programming          | 58.0     % | ENROLLED  
+S1148        | Java Programming          | 92.0     % | ENROLLED  
+S1150        | Java Programming          | 25.0     % | ENROLLED  
+S1152        | Java Programming          | 59.0     % | ENROLLED  
+S1154        | Java Programming          | 93.0     % | ENROLLED  
+S1156        | Java Programming          | 26.0     % | ENROLLED  
+S1158        | Java Programming          | 60.0     % | ENROLLED  
+S1160        | Java Programming          | 94.0     % | ENROLLED  
+S1162        | Java Programming          | 27.0     % | ENROLLED  
+S1164        | Java Programming          | 61.0     % | ENROLLED  
+S1166        | Java Programming          | 95.0     % | ENROLLED  
+S1168        | Java Programming          | 28.0     % | ENROLLED  
+S1170        | Java Programming          | 62.0     % | ENROLLED  
+S1172        | Java Programming          | 96.0     % | ENROLLED  
+S1174        | Java Programming          | 29.0     % | ENROLLED  
+S1176        | Java Programming          | 63.0     % | ENROLLED  
+S1178        | Java Programming          | 97.0     % | ENROLLED  
+S1180        | Java Programming          | 30.0     % | ENROLLED  
+S1182        | Java Programming          | 64.0     % | ENROLLED  
+S1184        | Java Programming          | 98.0     % | ENROLLED  
+S1186        | Java Programming          | 31.0     % | ENROLLED  
+S1188        | Java Programming          | 65.0     % | ENROLLED  
+S1190        | Java Programming          | 99.0     % | ENROLLED  
+S1192        | Java Programming          | 32.0     % | ENROLLED  
+S1194        | Java Programming          | 66.0     % | ENROLLED  
+S1196        | Java Programming          | 100.0    % | COMPLETED 
+S1198        | Java Programming          | 33.0     % | ENROLLED  
+S1200        | Java Programming          | 67.0     % | ENROLLED  
+S1202        | Java Programming          | 0.0      % | ENROLLED  
+S1204        | Java Programming          | 34.0     % | ENROLLED  
+S1206        | Java Programming          | 68.0     % | ENROLLED  
+S1208        | Java Programming          | 1.0      % | ENROLLED  
+S1210        | Java Programming          | 35.0     % | ENROLLED  
+S1212        | Java Programming          | 69.0     % | ENROLLED  
+S1214        | Java Programming          | 2.0      % | ENROLLED  
+S1216        | Java Programming          | 36.0     % | ENROLLED  
+S1218        | Java Programming          | 70.0     % | ENROLLED  
+S1220        | Java Programming          | 3.0      % | ENROLLED  
+S1222        | Java Programming          | 37.0     % | ENROLLED  
+S1224        | Java Programming          | 71.0     % | ENROLLED  
+S1226        | Java Programming          | 4.0      % | ENROLLED  
+S1228        | Java Programming          | 38.0     % | ENROLLED  
+S1230        | Java Programming          | 72.0     % | ENROLLED  
+S1232        | Java Programming          | 5.0      % | ENROLLED  
+S1234        | Java Programming          | 39.0     % | ENROLLED  
+S1236        | Java Programming          | 73.0     % | ENROLLED  
+S1238        | Java Programming          | 6.0      % | ENROLLED  
+S1240        | Java Programming          | 40.0     % | ENROLLED  
+S1242        | Java Programming          | 74.0     % | ENROLLED  
+S1244        | Java Programming          | 7.0      % | ENROLLED  
+S1246        | Java Programming          | 41.0     % | ENROLLED  
+S1248        | Java Programming          | 75.0     % | ENROLLED  
+S1250        | Java Programming          | 8.0      % | ENROLLED  
+S1252        | Java Programming          | 42.0     % | ENROLLED  
+S1254        | Java Programming          | 76.0     % | ENROLLED  
+S1256        | Java Programming          | 9.0      % | ENROLLED  
+S1258        | Java Programming          | 43.0     % | ENROLLED  
+S1260        | Java Programming          | 77.0     % | ENROLLED  
+S1262        | Java Programming          | 10.0     % | ENROLLED  
+S1264        | Java Programming          | 44.0     % | ENROLLED  
+S1266        | Java Programming          | 78.0     % | ENROLLED  
+S1268        | Java Programming          | 11.0     % | ENROLLED  
+S1270        | Java Programming          | 45.0     % | ENROLLED  
+S1272        | Java Programming          | 79.0     % | ENROLLED  
+S1274        | Java Programming          | 12.0     % | ENROLLED  
+S1276        | Java Programming          | 46.0     % | ENROLLED  
+S1278        | Java Programming          | 80.0     % | ENROLLED  
+S1280        | Java Programming          | 13.0     % | ENROLLED  
+S1282        | Java Programming          | 47.0     % | ENROLLED  
+S1284        | Java Programming          | 81.0     % | ENROLLED  
+S1286        | Java Programming          | 14.0     % | ENROLLED  
+S1288        | Java Programming          | 48.0     % | ENROLLED  
+S1290        | Java Programming          | 82.0     % | ENROLLED  
+S1292        | Java Programming          | 15.0     % | ENROLLED  
+S1294        | Java Programming          | 49.0     % | ENROLLED  
+S1296        | Java Programming          | 83.0     % | ENROLLED  
+S1298        | Java Programming          | 16.0     % | ENROLLED  
+S1300        | Java Programming          | 50.0     % | ENROLLED  
+S1302        | Java Programming          | 84.0     % | ENROLLED  
+S1304        | Java Programming          | 17.0     % | ENROLLED  
+S1306        | Java Programming          | 51.0     % | ENROLLED  
+S1308        | Java Programming          | 85.0     % | ENROLLED  
+S1310        | Java Programming          | 18.0     % | ENROLLED  
+S1312        | Java Programming          | 52.0     % | ENROLLED  
+S1314        | Java Programming          | 86.0     % | ENROLLED  
+S1316        | Java Programming          | 19.0     % | ENROLLED  
+S1318        | Java Programming          | 53.0     % | ENROLLED  
+S1320        | Java Programming          | 87.0     % | ENROLLED  
+S1322        | Java Programming          | 20.0     % | ENROLLED  
+S1324        | Java Programming          | 54.0     % | ENROLLED  
+S1326        | Java Programming          | 88.0     % | ENROLLED  
+S1328        | Java Programming          | 21.0     % | ENROLLED  
+S1330        | Java Programming          | 55.0     % | ENROLLED  
+S1332        | Java Programming          | 89.0     % | ENROLLED  
+S1334        | Java Programming          | 22.0     % | ENROLLED  
+S1336        | Java Programming          | 56.0     % | ENROLLED  
+S1338        | Java Programming          | 90.0     % | ENROLLED  
+S1340        | Java Programming          | 23.0     % | ENROLLED  
+S1342        | Java Programming          | 57.0     % | ENROLLED  
+S1344        | Java Programming          | 91.0     % | ENROLLED  
+S1346        | Java Programming          | 24.0     % | ENROLLED  
+S1348        | Java Programming          | 58.0     % | ENROLLED  
+S1350        | Java Programming          | 92.0     % | ENROLLED  
+S1352        | Java Programming          | 25.0     % | ENROLLED  
+S1354        | Java Programming          | 59.0     % | ENROLLED  
+S1356        | Java Programming          | 93.0     % | ENROLLED  
+S1358        | Java Programming          | 26.0     % | ENROLLED  
+S1360        | Java Programming          | 60.0     % | ENROLLED  
+S1362        | Java Programming          | 94.0     % | ENROLLED  
+S1364        | Java Programming          | 27.0     % | ENROLLED  
+S1366        | Java Programming          | 61.0     % | ENROLLED  
+S1368        | Java Programming          | 95.0     % | ENROLLED  
+S1370        | Java Programming          | 28.0     % | ENROLLED  
+S1372        | Java Programming          | 62.0     % | ENROLLED  
+S1374        | Java Programming          | 96.0     % | ENROLLED  
+S1376        | Java Programming          | 29.0     % | ENROLLED  
+S1378        | Java Programming          | 63.0     % | ENROLLED  
+S1380        | Java Programming          | 97.0     % | ENROLLED  
+S1382        | Java Programming          | 30.0     % | ENROLLED  
+S1384        | Java Programming          | 64.0     % | ENROLLED  
+S1386        | Java Programming          | 98.0     % | ENROLLED  
+S1388        | Java Programming          | 31.0     % | ENROLLED  
+S1390        | Java Programming          | 65.0     % | ENROLLED  
+S1392        | Java Programming          | 99.0     % | ENROLLED  
+S1394        | Java Programming          | 32.0     % | ENROLLED  
+S1396        | Java Programming          | 66.0     % | ENROLLED  
+S1398        | Java Programming          | 100.0    % | COMPLETED 
+S1400        | Java Programming          | 33.0     % | ENROLLED  
+S1402        | Java Programming          | 67.0     % | ENROLLED  
+S1404        | Java Programming          | 0.0      % | ENROLLED  
+S1406        | Java Programming          | 34.0     % | ENROLLED  
+S1408        | Java Programming          | 68.0     % | ENROLLED  
+S1410        | Java Programming          | 1.0      % | ENROLLED  
+S1412        | Java Programming          | 35.0     % | ENROLLED  
+S1414        | Java Programming          | 69.0     % | ENROLLED  
+S1416        | Java Programming          | 2.0      % | ENROLLED  
+S1418        | Java Programming          | 36.0     % | ENROLLED  
+S1420        | Java Programming          | 70.0     % | ENROLLED  
+S1422        | Java Programming          | 3.0      % | ENROLLED  
+S1424        | Java Programming          | 37.0     % | ENROLLED  
+S1426        | Java Programming          | 71.0     % | ENROLLED  
+S1428        | Java Programming          | 4.0      % | ENROLLED  
+S1430        | Java Programming          | 38.0     % | ENROLLED  
+S1432        | Java Programming          | 72.0     % | ENROLLED  
+S1434        | Java Programming          | 5.0      % | ENROLLED  
+S1436        | Java Programming          | 39.0     % | ENROLLED  
+S1438        | Java Programming          | 73.0     % | ENROLLED  
+S1440        | Java Programming          | 6.0      % | ENROLLED  
+S1442        | Java Programming          | 40.0     % | ENROLLED  
+S1444        | Java Programming          | 74.0     % | ENROLLED  
+S1446        | Java Programming          | 7.0      % | ENROLLED  
+S1448        | Java Programming          | 41.0     % | ENROLLED  
+S1450        | Java Programming          | 75.0     % | ENROLLED  
+S1452        | Java Programming          | 8.0      % | ENROLLED  
+S1454        | Java Programming          | 42.0     % | ENROLLED  
+S1456        | Java Programming          | 76.0     % | ENROLLED  
+S1458        | Java Programming          | 9.0      % | ENROLLED  
+S1460        | Java Programming          | 43.0     % | ENROLLED  
+S1462        | Java Programming          | 77.0     % | ENROLLED  
+S1464        | Java Programming          | 10.0     % | ENROLLED  
+S1466        | Java Programming          | 44.0     % | ENROLLED  
+S1468        | Java Programming          | 78.0     % | ENROLLED  
+S1470        | Java Programming          | 11.0     % | ENROLLED  
+S1472        | Java Programming          | 45.0     % | ENROLLED  
+S1474        | Java Programming          | 79.0     % | ENROLLED  
+S1476        | Java Programming          | 12.0     % | ENROLLED  
+S1478        | Java Programming          | 46.0     % | ENROLLED  
+S1480        | Java Programming          | 80.0     % | ENROLLED  
+S1482        | Java Programming          | 13.0     % | ENROLLED  
+S1484        | Java Programming          | 47.0     % | ENROLLED  
+S1486        | Java Programming          | 81.0     % | ENROLLED  
+S1488        | Java Programming          | 14.0     % | ENROLLED  
+S1490        | Java Programming          | 48.0     % | ENROLLED  
+S1492        | Java Programming          | 82.0     % | ENROLLED  
+S1494        | Java Programming          | 15.0     % | ENROLLED  
+S1496        | Java Programming          | 49.0     % | ENROLLED  
+S1498        | Java Programming          | 83.0     % | ENROLLED  
+S1500        | Java Programming          | 16.0     % | ENROLLED  
+S1003        | Object Oriented Programming | 39.0     % | ENROLLED  
+S1006        | Object Oriented Programming | 78.0     % | ENROLLED  
+S1009        | Object Oriented Programming | 16.0     % | ENROLLED  
+S1012        | Object Oriented Programming | 55.0     % | ENROLLED  
+S1015        | Object Oriented Programming | 94.0     % | ENROLLED  
+S1018        | Object Oriented Programming | 32.0     % | ENROLLED  
+S1021        | Object Oriented Programming | 71.0     % | ENROLLED  
+S1024        | Object Oriented Programming | 9.0      % | ENROLLED  
+S1027        | Object Oriented Programming | 48.0     % | ENROLLED  
+S1030        | Object Oriented Programming | 87.0     % | ENROLLED  
+S1033        | Object Oriented Programming | 25.0     % | ENROLLED  
+S1036        | Object Oriented Programming | 64.0     % | ENROLLED  
+S1039        | Object Oriented Programming | 2.0      % | ENROLLED  
+S1042        | Object Oriented Programming | 41.0     % | ENROLLED  
+S1045        | Object Oriented Programming | 80.0     % | ENROLLED  
+S1048        | Object Oriented Programming | 18.0     % | ENROLLED  
+S1051        | Object Oriented Programming | 57.0     % | ENROLLED  
+S1054        | Object Oriented Programming | 96.0     % | ENROLLED  
+S1057        | Object Oriented Programming | 34.0     % | ENROLLED  
+S1060        | Object Oriented Programming | 73.0     % | ENROLLED  
+S1063        | Object Oriented Programming | 11.0     % | ENROLLED  
+S1066        | Object Oriented Programming | 50.0     % | ENROLLED  
+S1069        | Object Oriented Programming | 89.0     % | ENROLLED  
+S1072        | Object Oriented Programming | 27.0     % | ENROLLED  
+S1075        | Object Oriented Programming | 66.0     % | ENROLLED  
+S1078        | Object Oriented Programming | 4.0      % | ENROLLED  
+S1081        | Object Oriented Programming | 43.0     % | ENROLLED  
+S1084        | Object Oriented Programming | 82.0     % | ENROLLED  
+S1087        | Object Oriented Programming | 20.0     % | ENROLLED  
+S1090        | Object Oriented Programming | 59.0     % | ENROLLED  
+S1093        | Object Oriented Programming | 98.0     % | ENROLLED  
+S1096        | Object Oriented Programming | 36.0     % | ENROLLED  
+S1099        | Object Oriented Programming | 75.0     % | ENROLLED  
+S1102        | Object Oriented Programming | 13.0     % | ENROLLED  
+S1105        | Object Oriented Programming | 52.0     % | ENROLLED  
+S1108        | Object Oriented Programming | 91.0     % | ENROLLED  
+S1111        | Object Oriented Programming | 29.0     % | ENROLLED  
+S1114        | Object Oriented Programming | 68.0     % | ENROLLED  
+S1117        | Object Oriented Programming | 6.0      % | ENROLLED  
+S1120        | Object Oriented Programming | 45.0     % | ENROLLED  
+S1123        | Object Oriented Programming | 84.0     % | ENROLLED  
+S1126        | Object Oriented Programming | 22.0     % | ENROLLED  
+S1129        | Object Oriented Programming | 61.0     % | ENROLLED  
+S1132        | Object Oriented Programming | 100.0    % | COMPLETED 
+S1135        | Object Oriented Programming | 38.0     % | ENROLLED  
+S1138        | Object Oriented Programming | 77.0     % | ENROLLED  
+S1141        | Object Oriented Programming | 15.0     % | ENROLLED  
+S1144        | Object Oriented Programming | 54.0     % | ENROLLED  
+S1147        | Object Oriented Programming | 93.0     % | ENROLLED  
+S1150        | Object Oriented Programming | 31.0     % | ENROLLED  
+S1153        | Object Oriented Programming | 70.0     % | ENROLLED  
+S1156        | Object Oriented Programming | 8.0      % | ENROLLED  
+S1159        | Object Oriented Programming | 47.0     % | ENROLLED  
+S1162        | Object Oriented Programming | 86.0     % | ENROLLED  
+S1165        | Object Oriented Programming | 24.0     % | ENROLLED  
+S1168        | Object Oriented Programming | 63.0     % | ENROLLED  
+S1171        | Object Oriented Programming | 1.0      % | ENROLLED  
+S1174        | Object Oriented Programming | 40.0     % | ENROLLED  
+S1177        | Object Oriented Programming | 79.0     % | ENROLLED  
+S1180        | Object Oriented Programming | 17.0     % | ENROLLED  
+S1183        | Object Oriented Programming | 56.0     % | ENROLLED  
+S1186        | Object Oriented Programming | 95.0     % | ENROLLED  
+S1189        | Object Oriented Programming | 33.0     % | ENROLLED  
+S1192        | Object Oriented Programming | 72.0     % | ENROLLED  
+S1195        | Object Oriented Programming | 10.0     % | ENROLLED  
+S1198        | Object Oriented Programming | 49.0     % | ENROLLED  
+S1201        | Object Oriented Programming | 88.0     % | ENROLLED  
+S1204        | Object Oriented Programming | 26.0     % | ENROLLED  
+S1207        | Object Oriented Programming | 65.0     % | ENROLLED  
+S1210        | Object Oriented Programming | 3.0      % | ENROLLED  
+S1213        | Object Oriented Programming | 42.0     % | ENROLLED  
+S1216        | Object Oriented Programming | 81.0     % | ENROLLED  
+S1219        | Object Oriented Programming | 19.0     % | ENROLLED  
+S1222        | Object Oriented Programming | 58.0     % | ENROLLED  
+S1225        | Object Oriented Programming | 97.0     % | ENROLLED  
+S1228        | Object Oriented Programming | 35.0     % | ENROLLED  
+S1231        | Object Oriented Programming | 74.0     % | ENROLLED  
+S1234        | Object Oriented Programming | 12.0     % | ENROLLED  
+S1237        | Object Oriented Programming | 51.0     % | ENROLLED  
+S1240        | Object Oriented Programming | 90.0     % | ENROLLED  
+S1243        | Object Oriented Programming | 28.0     % | ENROLLED  
+S1246        | Object Oriented Programming | 67.0     % | ENROLLED  
+S1249        | Object Oriented Programming | 5.0      % | ENROLLED  
+S1252        | Object Oriented Programming | 44.0     % | ENROLLED  
+S1255        | Object Oriented Programming | 83.0     % | ENROLLED  
+S1258        | Object Oriented Programming | 21.0     % | ENROLLED  
+S1261        | Object Oriented Programming | 60.0     % | ENROLLED  
+S1264        | Object Oriented Programming | 99.0     % | ENROLLED  
+S1267        | Object Oriented Programming | 37.0     % | ENROLLED  
+S1270        | Object Oriented Programming | 76.0     % | ENROLLED  
+S1273        | Object Oriented Programming | 14.0     % | ENROLLED  
+S1276        | Object Oriented Programming | 53.0     % | ENROLLED  
+S1279        | Object Oriented Programming | 92.0     % | ENROLLED  
+S1282        | Object Oriented Programming | 30.0     % | ENROLLED  
+S1285        | Object Oriented Programming | 69.0     % | ENROLLED  
+S1288        | Object Oriented Programming | 7.0      % | ENROLLED  
+S1291        | Object Oriented Programming | 46.0     % | ENROLLED  
+S1294        | Object Oriented Programming | 85.0     % | ENROLLED  
+S1297        | Object Oriented Programming | 23.0     % | ENROLLED  
+S1300        | Object Oriented Programming | 62.0     % | ENROLLED  
+S1303        | Object Oriented Programming | 0.0      % | ENROLLED  
+S1306        | Object Oriented Programming | 39.0     % | ENROLLED  
+S1309        | Object Oriented Programming | 78.0     % | ENROLLED  
+S1312        | Object Oriented Programming | 16.0     % | ENROLLED  
+S1315        | Object Oriented Programming | 55.0     % | ENROLLED  
+S1318        | Object Oriented Programming | 94.0     % | ENROLLED  
+S1321        | Object Oriented Programming | 32.0     % | ENROLLED  
+S1324        | Object Oriented Programming | 71.0     % | ENROLLED  
+S1327        | Object Oriented Programming | 9.0      % | ENROLLED  
+S1330        | Object Oriented Programming | 48.0     % | ENROLLED  
+S1333        | Object Oriented Programming | 87.0     % | ENROLLED  
+S1336        | Object Oriented Programming | 25.0     % | ENROLLED  
+S1339        | Object Oriented Programming | 64.0     % | ENROLLED  
+S1342        | Object Oriented Programming | 2.0      % | ENROLLED  
+S1345        | Object Oriented Programming | 41.0     % | ENROLLED  
+S1348        | Object Oriented Programming | 80.0     % | ENROLLED  
+S1351        | Object Oriented Programming | 18.0     % | ENROLLED  
+S1354        | Object Oriented Programming | 57.0     % | ENROLLED  
+S1357        | Object Oriented Programming | 96.0     % | ENROLLED  
+S1360        | Object Oriented Programming | 34.0     % | ENROLLED  
+S1363        | Object Oriented Programming | 73.0     % | ENROLLED  
+S1366        | Object Oriented Programming | 11.0     % | ENROLLED  
+S1369        | Object Oriented Programming | 50.0     % | ENROLLED  
+S1372        | Object Oriented Programming | 89.0     % | ENROLLED  
+S1375        | Object Oriented Programming | 27.0     % | ENROLLED  
+S1378        | Object Oriented Programming | 66.0     % | ENROLLED  
+S1381        | Object Oriented Programming | 4.0      % | ENROLLED  
+S1384        | Object Oriented Programming | 43.0     % | ENROLLED  
+S1387        | Object Oriented Programming | 82.0     % | ENROLLED  
+S1390        | Object Oriented Programming | 20.0     % | ENROLLED  
+S1393        | Object Oriented Programming | 59.0     % | ENROLLED  
+S1396        | Object Oriented Programming | 98.0     % | ENROLLED  
+S1399        | Object Oriented Programming | 36.0     % | ENROLLED  
+S1402        | Object Oriented Programming | 75.0     % | ENROLLED  
+S1405        | Object Oriented Programming | 13.0     % | ENROLLED  
+S1408        | Object Oriented Programming | 52.0     % | ENROLLED  
+S1411        | Object Oriented Programming | 91.0     % | ENROLLED  
+S1414        | Object Oriented Programming | 29.0     % | ENROLLED  
+S1417        | Object Oriented Programming | 68.0     % | ENROLLED  
+S1420        | Object Oriented Programming | 6.0      % | ENROLLED  
+S1423        | Object Oriented Programming | 45.0     % | ENROLLED  
+S1426        | Object Oriented Programming | 84.0     % | ENROLLED  
+S1429        | Object Oriented Programming | 22.0     % | ENROLLED  
+S1432        | Object Oriented Programming | 61.0     % | ENROLLED  
+S1435        | Object Oriented Programming | 100.0    % | COMPLETED 
+S1438        | Object Oriented Programming | 38.0     % | ENROLLED  
+S1441        | Object Oriented Programming | 77.0     % | ENROLLED  
+S1444        | Object Oriented Programming | 15.0     % | ENROLLED  
+S1447        | Object Oriented Programming | 54.0     % | ENROLLED  
+S1450        | Object Oriented Programming | 93.0     % | ENROLLED  
+S1453        | Object Oriented Programming | 31.0     % | ENROLLED  
+S1456        | Object Oriented Programming | 70.0     % | ENROLLED  
+S1459        | Object Oriented Programming | 8.0      % | ENROLLED  
+S1462        | Object Oriented Programming | 47.0     % | ENROLLED  
+S1465        | Object Oriented Programming | 86.0     % | ENROLLED  
+S1468        | Object Oriented Programming | 24.0     % | ENROLLED  
+S1471        | Object Oriented Programming | 63.0     % | ENROLLED  
+S1474        | Object Oriented Programming | 1.0      % | ENROLLED  
+S1477        | Object Oriented Programming | 40.0     % | ENROLLED  
+S1480        | Object Oriented Programming | 79.0     % | ENROLLED  
+S1483        | Object Oriented Programming | 17.0     % | ENROLLED  
+S1486        | Object Oriented Programming | 56.0     % | ENROLLED  
+S1489        | Object Oriented Programming | 95.0     % | ENROLLED  
+S1492        | Object Oriented Programming | 33.0     % | ENROLLED  
+S1495        | Object Oriented Programming | 72.0     % | ENROLLED  
+S1498        | Object Oriented Programming | 10.0     % | ENROLLED  
+S1005        | Data Structures           | 55.0     % | ENROLLED  
+S1010        | Data Structures           | 9.0      % | ENROLLED  
+S1015        | Data Structures           | 64.0     % | ENROLLED  
+S1020        | Data Structures           | 18.0     % | ENROLLED  
+S1025        | Data Structures           | 73.0     % | ENROLLED  
+S1030        | Data Structures           | 27.0     % | ENROLLED  
+S1035        | Data Structures           | 82.0     % | ENROLLED  
+S1040        | Data Structures           | 36.0     % | ENROLLED  
+S1045        | Data Structures           | 91.0     % | ENROLLED  
+S1050        | Data Structures           | 45.0     % | ENROLLED  
+S1055        | Data Structures           | 100.0    % | COMPLETED 
+S1060        | Data Structures           | 54.0     % | ENROLLED  
+S1065        | Data Structures           | 8.0      % | ENROLLED  
+S1070        | Data Structures           | 63.0     % | ENROLLED  
+S1075        | Data Structures           | 17.0     % | ENROLLED  
+S1080        | Data Structures           | 72.0     % | ENROLLED  
+S1085        | Data Structures           | 26.0     % | ENROLLED  
+S1090        | Data Structures           | 81.0     % | ENROLLED  
+S1095        | Data Structures           | 35.0     % | ENROLLED  
+S1100        | Data Structures           | 90.0     % | ENROLLED  
+S1105        | Data Structures           | 44.0     % | ENROLLED  
+S1110        | Data Structures           | 99.0     % | ENROLLED  
+S1115        | Data Structures           | 53.0     % | ENROLLED  
+S1120        | Data Structures           | 7.0      % | ENROLLED  
+S1125        | Data Structures           | 62.0     % | ENROLLED  
+S1130        | Data Structures           | 16.0     % | ENROLLED  
+S1135        | Data Structures           | 71.0     % | ENROLLED  
+S1140        | Data Structures           | 25.0     % | ENROLLED  
+S1145        | Data Structures           | 80.0     % | ENROLLED  
+S1150        | Data Structures           | 34.0     % | ENROLLED  
+S1155        | Data Structures           | 89.0     % | ENROLLED  
+S1160        | Data Structures           | 43.0     % | ENROLLED  
+S1165        | Data Structures           | 98.0     % | ENROLLED  
+S1170        | Data Structures           | 52.0     % | ENROLLED  
+S1175        | Data Structures           | 6.0      % | ENROLLED  
+S1180        | Data Structures           | 61.0     % | ENROLLED  
+S1185        | Data Structures           | 15.0     % | ENROLLED  
+S1190        | Data Structures           | 70.0     % | ENROLLED  
+S1195        | Data Structures           | 24.0     % | ENROLLED  
+S1200        | Data Structures           | 79.0     % | ENROLLED  
+S1205        | Data Structures           | 33.0     % | ENROLLED  
+S1210        | Data Structures           | 88.0     % | ENROLLED  
+S1215        | Data Structures           | 42.0     % | ENROLLED  
+S1220        | Data Structures           | 97.0     % | ENROLLED  
+S1225        | Data Structures           | 51.0     % | ENROLLED  
+S1230        | Data Structures           | 5.0      % | ENROLLED  
+S1235        | Data Structures           | 60.0     % | ENROLLED  
+S1240        | Data Structures           | 14.0     % | ENROLLED  
+S1245        | Data Structures           | 69.0     % | ENROLLED  
+S1250        | Data Structures           | 23.0     % | ENROLLED  
+S1255        | Data Structures           | 78.0     % | ENROLLED  
+S1260        | Data Structures           | 32.0     % | ENROLLED  
+S1265        | Data Structures           | 87.0     % | ENROLLED  
+S1270        | Data Structures           | 41.0     % | ENROLLED  
+S1275        | Data Structures           | 96.0     % | ENROLLED  
+S1280        | Data Structures           | 50.0     % | ENROLLED  
+S1285        | Data Structures           | 4.0      % | ENROLLED  
+S1290        | Data Structures           | 59.0     % | ENROLLED  
+S1295        | Data Structures           | 13.0     % | ENROLLED  
+S1300        | Data Structures           | 68.0     % | ENROLLED  
+S1305        | Data Structures           | 22.0     % | ENROLLED  
+S1310        | Data Structures           | 77.0     % | ENROLLED  
+S1315        | Data Structures           | 31.0     % | ENROLLED  
+S1320        | Data Structures           | 86.0     % | ENROLLED  
+S1325        | Data Structures           | 40.0     % | ENROLLED  
+S1330        | Data Structures           | 95.0     % | ENROLLED  
+S1335        | Data Structures           | 49.0     % | ENROLLED  
+S1340        | Data Structures           | 3.0      % | ENROLLED  
+S1345        | Data Structures           | 58.0     % | ENROLLED  
+S1350        | Data Structures           | 12.0     % | ENROLLED  
+S1355        | Data Structures           | 67.0     % | ENROLLED  
+S1360        | Data Structures           | 21.0     % | ENROLLED  
+S1365        | Data Structures           | 76.0     % | ENROLLED  
+S1370        | Data Structures           | 30.0     % | ENROLLED  
+S1375        | Data Structures           | 85.0     % | ENROLLED  
+S1380        | Data Structures           | 39.0     % | ENROLLED  
+S1385        | Data Structures           | 94.0     % | ENROLLED  
+S1390        | Data Structures           | 48.0     % | ENROLLED  
+S1395        | Data Structures           | 2.0      % | ENROLLED  
+S1400        | Data Structures           | 57.0     % | ENROLLED  
+S1405        | Data Structures           | 11.0     % | ENROLLED  
+S1410        | Data Structures           | 66.0     % | ENROLLED  
+S1415        | Data Structures           | 20.0     % | ENROLLED  
+S1420        | Data Structures           | 75.0     % | ENROLLED  
+S1425        | Data Structures           | 29.0     % | ENROLLED  
+S1430        | Data Structures           | 84.0     % | ENROLLED  
+S1435        | Data Structures           | 38.0     % | ENROLLED  
+S1440        | Data Structures           | 93.0     % | ENROLLED  
+S1445        | Data Structures           | 47.0     % | ENROLLED  
+S1450        | Data Structures           | 1.0      % | ENROLLED  
+S1455        | Data Structures           | 56.0     % | ENROLLED  
+S1460        | Data Structures           | 10.0     % | ENROLLED  
+S1465        | Data Structures           | 65.0     % | ENROLLED  
+S1470        | Data Structures           | 19.0     % | ENROLLED  
+S1475        | Data Structures           | 74.0     % | ENROLLED  
+S1480        | Data Structures           | 28.0     % | ENROLLED  
+S1485        | Data Structures           | 83.0     % | ENROLLED  
+S1490        | Data Structures           | 37.0     % | ENROLLED  
+S1495        | Data Structures           | 92.0     % | ENROLLED  
+S1500        | Data Structures           | 46.0     % | ENROLLED  
+S1004        | Web Development           | 76.0     % | ENROLLED  
+S1008        | Web Development           | 51.0     % | ENROLLED  
+S1012        | Web Development           | 26.0     % | ENROLLED  
+S1016        | Web Development           | 1.0      % | ENROLLED  
+S1020        | Web Development           | 77.0     % | ENROLLED  
+S1024        | Web Development           | 52.0     % | ENROLLED  
+S1028        | Web Development           | 27.0     % | ENROLLED  
+S1032        | Web Development           | 2.0      % | ENROLLED  
+S1036        | Web Development           | 78.0     % | ENROLLED  
+S1040        | Web Development           | 53.0     % | ENROLLED  
+S1044        | Web Development           | 28.0     % | ENROLLED  
+S1048        | Web Development           | 3.0      % | ENROLLED  
+S1052        | Web Development           | 79.0     % | ENROLLED  
+S1056        | Web Development           | 54.0     % | ENROLLED  
+S1060        | Web Development           | 29.0     % | ENROLLED  
+S1064        | Web Development           | 4.0      % | ENROLLED  
+S1068        | Web Development           | 80.0     % | ENROLLED  
+S1072        | Web Development           | 55.0     % | ENROLLED  
+S1076        | Web Development           | 30.0     % | ENROLLED  
+S1080        | Web Development           | 5.0      % | ENROLLED  
+S1084        | Web Development           | 81.0     % | ENROLLED  
+S1088        | Web Development           | 56.0     % | ENROLLED  
+S1092        | Web Development           | 31.0     % | ENROLLED  
+S1096        | Web Development           | 6.0      % | ENROLLED  
+S1100        | Web Development           | 82.0     % | ENROLLED  
+S1104        | Web Development           | 57.0     % | ENROLLED  
+S1108        | Web Development           | 32.0     % | ENROLLED  
+S1112        | Web Development           | 7.0      % | ENROLLED  
+S1116        | Web Development           | 83.0     % | ENROLLED  
+S1120        | Web Development           | 58.0     % | ENROLLED  
+S1124        | Web Development           | 33.0     % | ENROLLED  
+S1128        | Web Development           | 8.0      % | ENROLLED  
+S1132        | Web Development           | 84.0     % | ENROLLED  
+S1136        | Web Development           | 59.0     % | ENROLLED  
+S1140        | Web Development           | 34.0     % | ENROLLED  
+S1144        | Web Development           | 9.0      % | ENROLLED  
+S1148        | Web Development           | 85.0     % | ENROLLED  
+S1152        | Web Development           | 60.0     % | ENROLLED  
+S1156        | Web Development           | 35.0     % | ENROLLED  
+S1160        | Web Development           | 10.0     % | ENROLLED  
+S1164        | Web Development           | 86.0     % | ENROLLED  
+S1168        | Web Development           | 61.0     % | ENROLLED  
+S1172        | Web Development           | 36.0     % | ENROLLED  
+S1176        | Web Development           | 11.0     % | ENROLLED  
+S1180        | Web Development           | 87.0     % | ENROLLED  
+S1184        | Web Development           | 62.0     % | ENROLLED  
+S1188        | Web Development           | 37.0     % | ENROLLED  
+S1192        | Web Development           | 12.0     % | ENROLLED  
+S1196        | Web Development           | 88.0     % | ENROLLED  
+S1200        | Web Development           | 63.0     % | ENROLLED  
+S1204        | Web Development           | 38.0     % | ENROLLED  
+S1208        | Web Development           | 13.0     % | ENROLLED  
+S1212        | Web Development           | 89.0     % | ENROLLED  
+S1216        | Web Development           | 64.0     % | ENROLLED  
+S1220        | Web Development           | 39.0     % | ENROLLED  
+S1224        | Web Development           | 14.0     % | ENROLLED  
+S1228        | Web Development           | 90.0     % | ENROLLED  
+S1232        | Web Development           | 65.0     % | ENROLLED  
+S1236        | Web Development           | 40.0     % | ENROLLED  
+S1240        | Web Development           | 15.0     % | ENROLLED  
+S1244        | Web Development           | 91.0     % | ENROLLED  
+S1248        | Web Development           | 66.0     % | ENROLLED  
+S1252        | Web Development           | 41.0     % | ENROLLED  
+S1256        | Web Development           | 16.0     % | ENROLLED  
+S1260        | Web Development           | 92.0     % | ENROLLED  
+S1264        | Web Development           | 67.0     % | ENROLLED  
+S1268        | Web Development           | 42.0     % | ENROLLED  
+S1272        | Web Development           | 17.0     % | ENROLLED  
+S1276        | Web Development           | 93.0     % | ENROLLED  
+S1280        | Web Development           | 68.0     % | ENROLLED  
+S1284        | Web Development           | 43.0     % | ENROLLED  
+S1288        | Web Development           | 18.0     % | ENROLLED  
+S1292        | Web Development           | 94.0     % | ENROLLED  
+S1296        | Web Development           | 69.0     % | ENROLLED  
+S1300        | Web Development           | 44.0     % | ENROLLED  
+S1304        | Web Development           | 19.0     % | ENROLLED  
+S1308        | Web Development           | 95.0     % | ENROLLED  
+S1312        | Web Development           | 70.0     % | ENROLLED  
+S1316        | Web Development           | 45.0     % | ENROLLED  
+S1320        | Web Development           | 20.0     % | ENROLLED  
+S1324        | Web Development           | 96.0     % | ENROLLED  
+S1328        | Web Development           | 71.0     % | ENROLLED  
+S1332        | Web Development           | 46.0     % | ENROLLED  
+S1336        | Web Development           | 21.0     % | ENROLLED  
+S1340        | Web Development           | 97.0     % | ENROLLED  
+S1344        | Web Development           | 72.0     % | ENROLLED  
+S1348        | Web Development           | 47.0     % | ENROLLED  
+S1352        | Web Development           | 22.0     % | ENROLLED  
+S1356        | Web Development           | 98.0     % | ENROLLED  
+S1360        | Web Development           | 73.0     % | ENROLLED  
+S1364        | Web Development           | 48.0     % | ENROLLED  
+S1368        | Web Development           | 23.0     % | ENROLLED  
+S1372        | Web Development           | 99.0     % | ENROLLED  
+S1376        | Web Development           | 74.0     % | ENROLLED  
+S1380        | Web Development           | 49.0     % | ENROLLED  
+S1384        | Web Development           | 24.0     % | ENROLLED  
+S1388        | Web Development           | 100.0    % | COMPLETED 
+S1392        | Web Development           | 75.0     % | ENROLLED  
+S1396        | Web Development           | 50.0     % | ENROLLED  
+S1400        | Web Development           | 25.0     % | ENROLLED  
+S1404        | Web Development           | 0.0      % | ENROLLED  
+S1408        | Web Development           | 76.0     % | ENROLLED  
+S1412        | Web Development           | 51.0     % | ENROLLED  
+S1416        | Web Development           | 26.0     % | ENROLLED  
+S1420        | Web Development           | 1.0      % | ENROLLED  
+S1424        | Web Development           | 77.0     % | ENROLLED  
+S1428        | Web Development           | 52.0     % | ENROLLED  
+S1432        | Web Development           | 27.0     % | ENROLLED  
+S1436        | Web Development           | 2.0      % | ENROLLED  
+S1440        | Web Development           | 78.0     % | ENROLLED  
+S1444        | Web Development           | 53.0     % | ENROLLED  
+S1448        | Web Development           | 28.0     % | ENROLLED  
+S1452        | Web Development           | 3.0      % | ENROLLED  
+S1456        | Web Development           | 79.0     % | ENROLLED  
+S1460        | Web Development           | 54.0     % | ENROLLED  
+S1464        | Web Development           | 29.0     % | ENROLLED  
+S1468        | Web Development           | 4.0      % | ENROLLED  
+S1472        | Web Development           | 80.0     % | ENROLLED  
+S1476        | Web Development           | 55.0     % | ENROLLED  
+S1480        | Web Development           | 30.0     % | ENROLLED  
+S1484        | Web Development           | 5.0      % | ENROLLED  
+S1488        | Web Development           | 81.0     % | ENROLLED  
+S1492        | Web Development           | 56.0     % | ENROLLED  
+S1496        | Web Development           | 31.0     % | ENROLLED  
+S1500        | Web Development           | 6.0      % | ENROLLED  
+S1006        | Database Systems          | 37.0     % | ENROLLED  
+S1012        | Database Systems          | 74.0     % | ENROLLED  
+S1018        | Database Systems          | 10.0     % | ENROLLED  
+S1024        | Database Systems          | 47.0     % | ENROLLED  
+S1030        | Database Systems          | 84.0     % | ENROLLED  
+S1036        | Database Systems          | 20.0     % | ENROLLED  
+S1042        | Database Systems          | 57.0     % | ENROLLED  
+S1048        | Database Systems          | 94.0     % | ENROLLED  
+S1054        | Database Systems          | 30.0     % | ENROLLED  
+S1060        | Database Systems          | 67.0     % | ENROLLED  
+S1066        | Database Systems          | 3.0      % | ENROLLED  
+S1072        | Database Systems          | 40.0     % | ENROLLED  
+S1078        | Database Systems          | 77.0     % | ENROLLED  
+S1084        | Database Systems          | 13.0     % | ENROLLED  
+S1090        | Database Systems          | 50.0     % | ENROLLED  
+S1096        | Database Systems          | 87.0     % | ENROLLED  
+S1102        | Database Systems          | 23.0     % | ENROLLED  
+S1108        | Database Systems          | 60.0     % | ENROLLED  
+S1114        | Database Systems          | 97.0     % | ENROLLED  
+S1120        | Database Systems          | 33.0     % | ENROLLED  
+S1126        | Database Systems          | 70.0     % | ENROLLED  
+S1132        | Database Systems          | 6.0      % | ENROLLED  
+S1138        | Database Systems          | 43.0     % | ENROLLED  
+S1144        | Database Systems          | 80.0     % | ENROLLED  
+S1150        | Database Systems          | 16.0     % | ENROLLED  
+S1156        | Database Systems          | 53.0     % | ENROLLED  
+S1162        | Database Systems          | 90.0     % | ENROLLED  
+S1168        | Database Systems          | 26.0     % | ENROLLED  
+S1174        | Database Systems          | 63.0     % | ENROLLED  
+S1180        | Database Systems          | 100.0    % | COMPLETED 
+S1186        | Database Systems          | 36.0     % | ENROLLED  
+S1192        | Database Systems          | 73.0     % | ENROLLED  
+S1198        | Database Systems          | 9.0      % | ENROLLED  
+S1204        | Database Systems          | 46.0     % | ENROLLED  
+S1210        | Database Systems          | 83.0     % | ENROLLED  
+S1216        | Database Systems          | 19.0     % | ENROLLED  
+S1222        | Database Systems          | 56.0     % | ENROLLED  
+S1228        | Database Systems          | 93.0     % | ENROLLED  
+S1234        | Database Systems          | 29.0     % | ENROLLED  
+S1240        | Database Systems          | 66.0     % | ENROLLED  
+S1246        | Database Systems          | 2.0      % | ENROLLED  
+S1252        | Database Systems          | 39.0     % | ENROLLED  
+S1258        | Database Systems          | 76.0     % | ENROLLED  
+S1264        | Database Systems          | 12.0     % | ENROLLED  
+S1270        | Database Systems          | 49.0     % | ENROLLED  
+S1276        | Database Systems          | 86.0     % | ENROLLED  
+S1282        | Database Systems          | 22.0     % | ENROLLED  
+S1288        | Database Systems          | 59.0     % | ENROLLED  
+S1294        | Database Systems          | 96.0     % | ENROLLED  
+S1300        | Database Systems          | 32.0     % | ENROLLED  
+S1306        | Database Systems          | 69.0     % | ENROLLED  
+S1312        | Database Systems          | 5.0      % | ENROLLED  
+S1318        | Database Systems          | 42.0     % | ENROLLED  
+S1324        | Database Systems          | 79.0     % | ENROLLED  
+S1330        | Database Systems          | 15.0     % | ENROLLED  
+S1336        | Database Systems          | 52.0     % | ENROLLED  
+S1342        | Database Systems          | 89.0     % | ENROLLED  
+S1348        | Database Systems          | 25.0     % | ENROLLED  
+S1354        | Database Systems          | 62.0     % | ENROLLED  
+S1360        | Database Systems          | 99.0     % | ENROLLED  
+S1366        | Database Systems          | 35.0     % | ENROLLED  
+S1372        | Database Systems          | 72.0     % | ENROLLED  
+S1378        | Database Systems          | 8.0      % | ENROLLED  
+S1384        | Database Systems          | 45.0     % | ENROLLED  
+S1390        | Database Systems          | 82.0     % | ENROLLED  
+S1396        | Database Systems          | 18.0     % | ENROLLED  
+S1402        | Database Systems          | 55.0     % | ENROLLED  
+S1408        | Database Systems          | 92.0     % | ENROLLED  
+S1414        | Database Systems          | 28.0     % | ENROLLED  
+S1420        | Database Systems          | 65.0     % | ENROLLED  
+S1426        | Database Systems          | 1.0      % | ENROLLED  
+S1432        | Database Systems          | 38.0     % | ENROLLED  
+S1438        | Database Systems          | 75.0     % | ENROLLED  
+S1444        | Database Systems          | 11.0     % | ENROLLED  
+S1450        | Database Systems          | 48.0     % | ENROLLED  
+S1456        | Database Systems          | 85.0     % | ENROLLED  
+S1462        | Database Systems          | 21.0     % | ENROLLED  
+S1468        | Database Systems          | 58.0     % | ENROLLED  
+S1474        | Database Systems          | 95.0     % | ENROLLED  
+S1480        | Database Systems          | 31.0     % | ENROLLED  
+S1486        | Database Systems          | 68.0     % | ENROLLED  
+S1492        | Database Systems          | 4.0      % | ENROLLED  
+S1498        | Database Systems          | 41.0     % | ENROLLED  
+100003       | Object Oriented Programming | 0.0      % | ENROLLED  
+=========================================================
