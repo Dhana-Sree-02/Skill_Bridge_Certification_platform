@@ -1,4 +1,4 @@
-# 🎓 SkillBridge LMS & Career Platform
+# 🎓 SkillBridge LMS & Career Platform - Done By 2500030321-K.Dhana Sree , 2500032509-Spurthi, 2500040203-Divya
 
 [![Java Version](https://img.shields.io/badge/Java-21-orange.svg?style=flat-square&logo=openjdk)](https://openjdk.org/)
 [![Database](https://img.shields.io/badge/PostgreSQL-15%2B-blue.svg?style=flat-square&logo=postgresql)](https://www.postgresql.org/)
